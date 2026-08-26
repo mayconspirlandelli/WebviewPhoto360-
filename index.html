@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador 360°</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="container"></div>
+
+    <div id="controls">
+        <button id="btn-zoom-in" title="Aproximar">+</button>
+        <button id="btn-zoom-out" title="Afastar">-</button>
+        <button id="btn-fullscreen" title="Tela cheia">&#x26F6;</button>
+    </div>
+
+    <div id="hint">Arraste com o mouse para olhar ao redor</div>
+
+    <div id="loading">
+        <p>Carregando panorama...</p>
+    </div>
+
+    <div id="error" class="hidden">
+        <p>Não foi possível carregar a imagem panorama.jpg</p>
+    </div>
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="js/panorama.js"></script>
+</body>
+</html>
